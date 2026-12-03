@@ -15,8 +15,8 @@ const config = {
 
 module.exports = {
   ...config,
-  token: process.env.TOKEN,
-  clientId: process.env.CLIENT_ID,
-  guildId: process.env.GUILD_ID,
+  token: MTU3MjY4MjI1NzA3MDY4NjM3OQ.GFBo1Q.cCo0RlKUadtzSCB5KFXMZvcTkNA7oqW6mEaRKs,
+  clientId: 1572682257070686379,
+  guildId: 1577611677401219122,
   genChannelId: process.env.GEN_CHANNEL_ID
 };
